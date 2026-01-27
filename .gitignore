@@ -8,4 +8,14 @@ venv/
 __pycache__/
 *.pyc
 
+# md files 
+API_ENDPOINTS.md
+AUTOMATION_IMPLEMENTATION_GUIDE.md
+AUTOMATION_PLAN.md
+MIGRATIONS_GUIDE.md
+README_IMAGES.md
+SCHEMAS_EXPLANATION
+
+# tests
+tests/
 

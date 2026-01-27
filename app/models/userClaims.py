@@ -7,7 +7,7 @@ class UserClaim(base):
     __tablename__= "user_claims"
 
     user_claim_id = Column(Integer, primary_key= True)
-    submission_id = Column(Integer, ForeignKey("clientkycsubmissions.submission_id"), nullable=False)  
+    submission_id = Column(Integer, ForeignKey("kycsubmissions.submission_id"), nullable=False)  
     full_name = Column(String(255), nullable=False)
     dob = Column(DateTime, nullable=False)
     address = Column(String(255), nullable=False)

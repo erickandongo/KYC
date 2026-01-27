@@ -4,11 +4,11 @@ from app.database import base
 from sqlalchemy.orm import relationship
 
 class VerificationReview(base):
-    __table_name__ = "verification_reviews"
+    __tablename__ = "verification_reviews"
 
     review_id = Column(Integer, primary_key= True)
-    submission_id = Column(Integer, ForeignKey("clientkycsubmissions.submission_id"), nullable=False) 
-    decision = Column(Enum("PENDING", "PROCESSING", "COMPLETED", "CANCELLED", name="submission_status"),
+    submission_id = Column(Integer, ForeignKey("kycsubmissions.submission_id"), nullable=False) 
+    decision = Column(Enum("PENDING", "PROCESSING", "APPROVED", "REJECTED", name="review_status"),
         default="PENDING", nullable=False)
     comment = Column(Text)
     review_at = Column(DateTime(timezone=True), default=lambda: datetime.now(timezone.utc))
